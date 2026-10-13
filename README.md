@@ -1,4 +1,3 @@
-# ifra-ui
 # Ifra UI
 
 **A reusable React component library built with React, TypeScript, and Vite.**
